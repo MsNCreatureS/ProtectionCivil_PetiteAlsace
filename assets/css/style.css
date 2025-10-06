@@ -518,8 +518,8 @@ section {
 
 .vehicules-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-    gap: 40px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
     margin-top: 60px;
     position: relative;
     z-index: 1;
@@ -543,11 +543,11 @@ section {
 
 .vehicule-badge {
     position: absolute;
-    top: 20px;
-    right: 20px;
+    top: 15px;
+    right: 15px;
     background: #2ecc71;
     color: white;
-    padding: 8px 20px;
+    padding: 6px 15px;
     border-radius: 50px;
     font-size: 0.75rem;
     font-weight: 700;
@@ -564,7 +564,7 @@ section {
 
 .vehicule-image {
     position: relative;
-    height: 250px;
+    height: 220px;
     overflow: hidden;
 }
 
@@ -579,126 +579,22 @@ section {
     transform: scale(1.05);
 }
 
-.vehicule-shine {
-    display: none;
-}
-
-.vehicule-content {
-    padding: 25px;
+.vehicule-info {
+    padding: 20px;
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.03) 100%);
 }
 
-.vehicule-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 10px;
-}
-
-.vehicule-header h3 {
-    font-size: 1.6rem;
-    font-weight: 700;
-    color: var(--primary-color);
-}
-
-.vehicule-number {
-    background: rgba(255, 107, 53, 0.2);
-    color: var(--primary-color);
-    padding: 5px 15px;
-    border-radius: 20px;
-    font-size: 0.9rem;
-    font-weight: 700;
-    border: 2px solid var(--primary-color);
-}
-
-.vehicule-name {
-    color: rgba(255, 255, 255, 0.7);
-    font-size: 0.95rem;
-    margin-bottom: 20px;
-    font-style: italic;
-}
-
-.vehicule-specs {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-    gap: 15px;
-    margin-bottom: 25px;
-}
-
-.spec-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-    padding: 15px 10px;
-    background: rgba(255, 107, 53, 0.1);
-    border-radius: 12px;
-    border: 1px solid rgba(255, 107, 53, 0.2);
-    transition: var(--transition);
-}
-
-.spec-item:hover {
-    background: rgba(255, 107, 53, 0.2);
-    transform: translateY(-3px);
-    border-color: var(--primary-color);
-}
-
-.spec-item i {
+.vehicule-info h3 {
     font-size: 1.5rem;
+    font-weight: 700;
     color: var(--primary-color);
+    margin-bottom: 8px;
 }
 
-.spec-item span {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 0.85rem;
-    font-weight: 500;
-    text-align: center;
-}
-
-.vehicule-stats {
-    display: grid;
-    gap: 15px;
-}
-
-.stat-bar {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.stat-bar span {
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 0.9rem;
-    font-weight: 600;
-}
-
-.progress-bar {
-    width: 100%;
-    height: 8px;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-    overflow: hidden;
-    position: relative;
-}
-
-.progress-fill {
-    height: 100%;
-    background: linear-gradient(90deg, var(--primary-color), var(--primary-light));
-    border-radius: 10px;
-    position: relative;
-    transition: width 1s cubic-bezier(0.23, 1, 0.32, 1);
-    box-shadow: 0 0 10px rgba(255, 107, 53, 0.5);
-}
-
-.progress-fill::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-    animation: shimmer 2s infinite;
+.vehicule-info p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95rem;
+    line-height: 1.5;
 }
 
 /* ========================================
@@ -1015,80 +911,76 @@ section {
 .footer {
     background: var(--secondary-color);
     color: white;
-    padding: 60px 0 0;
+    padding: 40px 0 0;
 }
 
-.footer-content {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 40px;
-    margin-bottom: 40px;
-}
-
-.footer-section h3,
-.footer-section h4 {
-    margin-bottom: 20px;
-    font-size: 1.3rem;
-}
-
-.footer-section p {
-    color: rgba(255, 255, 255, 0.8);
-    line-height: 1.8;
-    margin-bottom: 20px;
-}
-
-.footer-logo {
-    height: 60px;
-    width: auto;
-    margin-bottom: 15px;
-}
-
-.footer-social {
+.footer-simple {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 30px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-logo-section {
+    display: flex;
+    align-items: center;
     gap: 15px;
 }
 
-.social-link {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.1);
+.footer-logo {
+    height: 50px;
+    width: auto;
+}
+
+.footer-logo-section h3 {
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.footer-discord {
+    display: flex;
+}
+
+.discord-link {
     display: flex;
     align-items: center;
-    justify-content: center;
+    gap: 12px;
+    padding: 12px 30px;
+    background: #5865F2;
+    color: white;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
     transition: var(--transition);
 }
 
-.social-link:hover {
-    background: var(--primary-color);
+.discord-link:hover {
+    background: #4752C4;
     transform: translateY(-3px);
 }
 
-.footer-links li {
-    margin-bottom: 12px;
+.discord-link i {
+    font-size: 1.5rem;
 }
 
-.footer-links a {
-    color: rgba(255, 255, 255, 0.8);
-    transition: var(--transition);
+.footer-disclaimer {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 30px 0;
+    text-align: center;
 }
 
-.footer-links a:hover {
+.footer-disclaimer p {
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.footer-disclaimer a {
     color: var(--primary-color);
-    padding-left: 5px;
-}
-
-.footer-contact li {
-    display: flex;
-    align-items: flex-start;
-    gap: 10px;
-    margin-bottom: 15px;
-    color: rgba(255, 255, 255, 0.8);
-}
-
-.footer-contact i {
-    color: var(--primary-color);
-    margin-top: 3px;
+    text-decoration: underline;
 }
 
 .footer-bottom {
@@ -1117,25 +1009,6 @@ section {
 
 .footer-copyright {
     color: rgba(255, 255, 255, 0.8);
-}
-
-.footer-disclaimer {
-    background: rgba(0, 0, 0, 0.2);
-    padding: 20px;
-    border-radius: 10px;
-    margin-bottom: 30px;
-    text-align: center;
-}
-
-.footer-disclaimer p {
-    color: rgba(255, 255, 255, 0.9);
-    margin: 0;
-    font-size: 0.9rem;
-}
-
-.footer-disclaimer a {
-    color: var(--primary-color);
-    text-decoration: underline;
 }
 
 /* ========================================
@@ -1328,13 +1201,15 @@ section {
         grid-template-columns: 1fr;
     }
 
-    .footer-content {
-        grid-template-columns: 1fr;
+    .footer-simple {
+        flex-direction: column;
+        gap: 25px;
         text-align: center;
     }
 
-    .footer-social {
-        justify-content: center;
+    .footer-logo-section {
+        flex-direction: column;
+        gap: 10px;
     }
 
     .footer-bottom {
@@ -1365,5 +1240,14 @@ section {
     .contact-card,
     .contact-form {
         padding: 20px;
+    }
+
+    .discord-link {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .discord-link i {
+        font-size: 1.2rem;
     }
 }
